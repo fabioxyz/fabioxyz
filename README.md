@@ -9,6 +9,7 @@ I'm a **Computer Engineering student at IPB**, building iOS apps, Discord tools 
 
 | Project | What you'll find |
 | --- | --- |
+| **[Quanto Rendeu](https://github.com/fabioxyz/quantorendeu-pt)** ([live](https://quantorendeu.pt)) | A live web app and SEO guide hub for delivery couriers in Portugal to track real net profit, fuel, fleet fees and tax reserves. **Cloudflare Pages · Supabase · Stripe · JS** |
 | **[WakeFabio](https://github.com/fabioxyz/WakeFabio)** | A personal iOS alarm app with QR/barcode missions, maths challenges and wake-up checks. **SwiftUI · AlarmKit · GitHub Actions** |
 | **[+1BOT](https://github.com/fabioxyz/-1BOT)** | A Discord support system with departments, ticket workflows, audit logs and HTML transcripts. **Node.js · SQLite** |
 | **[BigStore Website](https://github.com/fabioxyz/BigStore-Website)** | A responsive storefront with Portuguese and English content. **HTML · CSS · JavaScript** |
@@ -22,7 +23,7 @@ I'm a **Computer Engineering student at IPB**, building iOS apps, Discord tools 
 
 ### Working with
 
-`Swift` `SwiftUI` `JavaScript` `Node.js` `discord.js` `SQLite` `C` `Java` `HTML & CSS` `Git`
+`Swift` `SwiftUI` `JavaScript` `Node.js` `discord.js` `SQLite` `C` `Java` `HTML & CSS` `Cloudflare Pages` `Supabase` `Stripe` `Git`
 
 ---
 
